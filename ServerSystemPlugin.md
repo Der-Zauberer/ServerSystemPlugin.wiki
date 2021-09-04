@@ -1,4 +1,3 @@
-# ServerSystemPlugin
 This is a Bukkit/Spigot plugin for permissions, multiworld features and other admin features.
 
 ## Features
